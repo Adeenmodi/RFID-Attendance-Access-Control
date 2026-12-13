@@ -10,7 +10,7 @@ A contactless card-based identification and door-access system built on the **AT
 
 ## Demo
 
-![Registered vs unregistered card](images/2_Registered_vs_Unregistered.png)
+![Registered vs unregistered card](MI_SA_images/2_Registered_vs_Unregistered.png)
 
 | Registered card | Unregistered card |
 |---|---|
@@ -33,7 +33,7 @@ A contactless card-based identification and door-access system built on the **AT
 
 ## System Overview
 
-![Block diagram](images/1_Block_Diagram.png)
+![Block diagram](MI_SA_images/1_Block_Diagram.png)
 
 **Flow:** Card -> RC522 -> (level shifter) -> AT89S52 -> LCD + Relay
 
